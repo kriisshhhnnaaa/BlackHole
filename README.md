@@ -1,3 +1,5 @@
+![Black Hole banner](docs/portfolio/banner.svg)
+
 # Black Hole
 
 An interactive, full-screen 3D black hole observatory built with React, Three.js, React Three Fiber, and Vite.
@@ -82,3 +84,13 @@ The scene is tuned to keep the event horizon visibly black while retaining color
 ## AI assistance
 
 Approximately 5% of the work used AI assistance for implementation support and wording suggestions. The project direction, feature choices, integration, testing, visual tuning, and final decisions were reviewed and completed as part of the project workflow.
+
+
+## Visual identity
+Near-black space, luminous amber plasma and cinematic depth.
+
+![Concept workflow](docs/portfolio/workflow.svg)
+
+![Color palette](docs/portfolio/palette.svg)
+
+[Art direction](docs/portfolio/ART-DIRECTION.md). Illustrations are concept artwork, not screenshots. No new functional tests performed.
